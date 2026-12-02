@@ -342,14 +342,15 @@
     </div>
   </div>
 <script>
-  const LASTFM_USER = "pissjess";
-  const LASTFM_API_KEY = "481035ef1e9c10cd66b53faaca17f4e5";
+  const LASTFM_USER = "pissjess".trim();
+  const LASTFM_API_KEY = "481035ef1e9c10cd66b53faaca17f4e5".trim();
 
   async function updateNowPlaying() {
     try {
-      // Use the official API root and specify the 'user.getrecenttracks' method
-      const url = `https://ws.audioscrobbler.com/2.0/?method=user.getrecenttracks&user=${LASTFM_USER}&api_key=${LASTFM_API_KEY}&format=json&limit=1`;
-      const res = await fetch(url);
+      const targetUrl = `https://audioscrobbler.com{encodeURIComponent(LASTFM_USER)}&api_key=${encodeURIComponent(LASTFM_API_KEY)}&format=json&limit=1`;
+      const proxyUrl = `https://corsproxy.io{encodeURIComponent(targetUrl)}`;
+
+      const res = await fetch(proxyUrl);
       const data = await res.json();
 
       if (data.error) {
@@ -359,15 +360,15 @@
       }
 
       const tracks = data.recenttracks.track;
-      const track = Array.isArray(tracks) ? tracks[0] : tracks;
+      const track = Array.isArray(tracks) ? tracks.at(0) : tracks;
 
       const isPlaying = track["@attr"] && track["@attr"].nowplaying === "true";
       const title = track.name;
       const artist = track.artist["#text"];
 
       let art = "https://placehold.co♪";
-      if (track.image && track.image[2] && track.image[2]["#text"]) {
-        art = track.image[2]["#text"];
+      if (track.image && track.image.at(2) && track.image.at(2)["#text"]) {
+        art = track.image.at(2)["#text"];
       }
 
       document.getElementById("track-name").textContent = title;
@@ -388,8 +389,8 @@
         status.textContent = "💿 LAST PLAYED";
       }
     } catch (err) {
-      document.getElementById("track-name").textContent = "Error: " + err.message;
-      document.getElementById("artist-name").textContent = "Check Last.fm username/key";
+      document.getElementById("track-name").textContent = "Music Offline";
+      document.getElementById("artist-name").textContent = "Check Last.fm connection ♡";
     }
   }
 
