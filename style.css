@@ -855,11 +855,13 @@ body {
   font-size: 6px;
 }
 
-/* 2. Shrinks the swirl art inside Contacting girl00420 so all 4 buttons fit cleanly */
+/* 2. Makes the swirl/character art wider and centered under Cinema */
 .divider-art {
-  font-size: 3.4px;
+  font-size: 5.2px;
+  letter-spacing: 0.4px;
   color: #ffe6f2;
-  margin-top: 10px;
+  margin-top: 12px;
+  text-align: center;
 }
 
 /* 3. Makes the lotus flower larger, wider, and centered inside girl00420's blogs */
