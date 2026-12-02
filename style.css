@@ -842,28 +842,30 @@ body {
   line-height: 0.92;
   letter-spacing: 0px;
   margin: 10px auto 4px auto;
-  overflow: visible;
+  overflow: hidden;
   user-select: none;
   pointer-events: none;
-  width: fit-content;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
 }
 
-/* 1. Fits the full "@peace" banner cleanly without cutting off the "e" */
+/* 1. Keeps "@peace" centered and crisp */
 .small-art {
-  font-size: 6.2px;
+  font-size: 6px;
 }
 
-/* 2. Fits the full kitten/angel art cleanly inside the Contacting box */
+/* 2. Shrinks the swirl art inside Contacting girl00420 so all 4 buttons fit cleanly */
 .divider-art {
-  font-size: 5.5px;
+  font-size: 3.4px;
   color: #ffe6f2;
-  margin-top: 12px;
+  margin-top: 10px;
 }
 
-/* 3. Scales the lotus flower smoothly inside girl00420's blogs */
+/* 3. Makes the lotus flower larger, wider, and centered inside girl00420's blogs */
 .blog-art {
-  font-size: 8.8px;
-  letter-spacing: 0.5px;
-  margin-top: 8px;
+  font-size: 10.5px;
+  letter-spacing: 0.8px;
+  margin-top: 12px;
 }
 
