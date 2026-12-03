@@ -347,10 +347,9 @@
 
   async function updateNowPlaying() {
     try {
-      const targetUrl = `https://audioscrobbler.com{encodeURIComponent(LASTFM_USER)}&api_key=${encodeURIComponent(LASTFM_API_KEY)}&format=json&limit=1`;
-      const proxyUrl = `https://corsproxy.io{encodeURIComponent(targetUrl)}`;
+      const url = `https://audioscrobbler.com{encodeURIComponent(LASTFM_USER)}&api_key=${encodeURIComponent(LASTFM_API_KEY)}&format=json&limit=1`;
 
-      const res = await fetch(proxyUrl);
+      const res = await fetch(url);
       const data = await res.json();
 
       if (data.error) {
@@ -389,8 +388,8 @@
         status.textContent = "💿 LAST PLAYED";
       }
     } catch (err) {
-      document.getElementById("track-name").textContent = "Music Offline";
-      document.getElementById("artist-name").textContent = "Check Last.fm connection ♡";
+      document.getElementById("track-name").textContent = "Error: " + err.message;
+      document.getElementById("artist-name").textContent = "Check adblocker or Last.fm key";
     }
   }
 
