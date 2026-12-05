@@ -1046,7 +1046,7 @@ body {
   color: #5c1d52 !important;
 }
 
-/* Keep the Current Rotation Song List Translucent Too */
+
 .song-list {
   background: rgba(255, 240, 250, 0.55) !important;
 }
@@ -1056,9 +1056,7 @@ body {
   border: 2px dashed #b8c9ff !important;
 }
 
-/* === PURE WHITE BRAILLE ART + PASTEL PINK & BABY BLUE OVERRIDE === */
 
-/* 1. Pure White Braille Art with Soft Pink-Blue Glow */
 .ascii-art,
 .small-art,
 .divider-art,
@@ -1067,7 +1065,7 @@ body {
   text-shadow: 0 0 6px rgba(255, 133, 208, 0.95), 0 0 10px rgba(145, 180, 255, 0.85) !important;
 }
 
-/* 2. Replace Dark Maroon Text with Soft Berry-Rose & Periwinkle */
+
 body,
 .box,
 .lace-box,
@@ -1075,12 +1073,12 @@ body,
 .box-content p,
 .box-content h4,
 .mood-box {
-  color: #8f477c !important; /* Soft rose-pink instead of dark maroon */
+  color: #8f477c !important; \
 }
 
 .box-content p strong,
 .box-content a {
-  color: #6c7ee0 !important; /* Dreamy periwinkle-blue highlights */
+  color: #6c7ee0 !important; 
 }
 
 .profile-name {
@@ -1094,7 +1092,7 @@ body,
   background: #ffffff !important;
 }
 
-/* 3. Top Marquee & Moon Banner in Soft Pink & Baby Blue */
+
 .marquee-bar {
   background: linear-gradient(90deg, #ffffff, #ffe6f5, #e6eeff, #ffe6f5, #ffffff) !important;
   border: 2px solid #ffb3e0 !important;
@@ -1109,10 +1107,10 @@ body,
 }
 
 .network-banner h2 {
-  color: #8093eb !important; /* Soft baby-blue moons instead of dark purple */
+  color: #8093eb !important; 
 }
 
-/* 4. Window Headers & Contact Buttons */
+
 .box-header {
   background: linear-gradient(180deg, #fff0f9 0%, #ffb3e0 48%, #d6a8ff 52%, #cce0ff 100%) !important;
   color: #7d3c6d !important;
@@ -1131,10 +1129,10 @@ body,
   color: #ffffff !important;
 }
 
-/* 5. Replace Dark Maroon Bookcase with Pastel Pink & Periwinkle Wood */
+
 .bookcase {
-  background: #e6b8dc !important; /* Soft pastel orchid interior */
-  border: 10px solid #b5caff !important; /* Baby-blue bookcase frame */
+  background: #e6b8dc !important; 
+  border: 10px solid #b5caff !important; 
   box-shadow: inset 0 0 18px rgba(115, 140, 230, 0.35), 0 6px 14px rgba(150, 120, 190, 0.3) !important;
 }
 
@@ -1150,7 +1148,7 @@ body,
   border: 1.5px solid #ffb3e0 !important;
 }
 
-/* 6. Record Player, Song List & Movie Text */
+
 .status-pill {
   background: linear-gradient(90deg, #ff85cf, #8ca6ff) !important;
 }
@@ -1177,13 +1175,12 @@ body,
 .song-item::after {
   color: #8093eb !important;
 }
-/* 1. Deeper Translucent Twilight-Lavender Tint ONLY on Boxes With Lace */
 .lace-box {
   background: rgba(152, 128, 194, 0.74) !important;
   background-color: rgba(152, 128, 194, 0.74) !important;
 }
 
-/* Keep text inside the lace boxes crisp light pink/white so it's easy to read */
+
 .lace-box .box-content p {
   color: #fff5fa !important;
 }
@@ -1191,7 +1188,7 @@ body,
 .lace-box .box-content p strong {
   color: #ffe0f5 !important;
 }
-/* Clean, Crisp White Braille Art (No Solid Blocky Spaces!) */
+
 .ascii-art,
 .small-art,
 .divider-art,
@@ -1201,15 +1198,15 @@ body,
   opacity: 1 !important;
   text-shadow: 0 1px 3px rgba(72, 42, 115, 0.9), 0 0 6px rgba(152, 128, 194, 0.85) !important;
 }
-/* Deep Twilight Indigo-Plum Bookcase with Periwinkle-Lilac Shelves */
+
 .bookcase {
-  background: #38285c !important; /* Rich, dark twilight indigo-plum interior */
-  border: 10px solid #6d5ca8 !important; /* Cool periwinkle-violet wood frame */
-  box-shadow: inset 0 0 22px rgba(18, 10, 38, 0.85), 0 6px 14px rgba(56, 40, 92, 0.45) !important;
+  background: #4a3228 !important; 
+  border: 10px solid #6b493b !important; 
+  box-shadow: inset 0 0 22px rgba(24, 14, 10, 0.85), 0 6px 14px rgba(56, 36, 28, 0.45) !important;
 }
 
 .shelf-tier {
-  background: linear-gradient(180deg, rgba(18, 10, 38, 0.55) 0%, rgba(56, 40, 92, 0.15) 55%, rgba(18, 10, 38, 0.35) 100%) !important;
-  border-bottom: 14px solid #8e7cc3 !important; /* Soft periwinkle-lilac wood shelves */
-  box-shadow: inset 0 -4px 6px rgba(25, 15, 50, 0.5), 0 4px 6px rgba(25, 15, 50, 0.4) !important;
+  background: linear-gradient(180deg, rgba(24, 14, 10, 0.55) 0%, rgba(74, 50, 40, 0.15) 55%, rgba(24, 14, 10, 0.35) 100%) !important;
+  border-bottom: 14px solid #7d5646 !important; 
+  box-shadow: inset 0 -4px 6px rgba(30, 18, 12, 0.55), 0 4px 6px rgba(30, 18, 12, 0.45) !important;
 }
