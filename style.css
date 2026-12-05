@@ -1191,4 +1191,13 @@ body,
 .lace-box .box-content p strong {
   color: #ffe0f5 !important;
 }
-
+/* Clean, Crisp White Braille Art (No Solid Blocky Spaces!) */
+.ascii-art,
+.small-art,
+.divider-art,
+.blog-art {
+  color: #ffffff !important;
+  font-weight: normal !important;
+  opacity: 1 !important;
+  text-shadow: 0 1px 3px rgba(72, 42, 115, 0.9), 0 0 6px rgba(152, 128, 194, 0.85) !important;
+}
