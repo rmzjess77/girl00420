@@ -1056,3 +1056,11 @@ body {
   border: 2px dashed #b8c9ff !important;
 }
 
+/* Makes all Braille art crisp white with a soft glow */
+.ascii-art,
+.small-art,
+.divider-art,
+.blog-art {
+  color: #ffffff !important;
+  text-shadow: 0 0 6px rgba(255, 105, 180, 0.85), 0 1px 2px rgba(92, 29, 82, 0.5) !important;
+}
