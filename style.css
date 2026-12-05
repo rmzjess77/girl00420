@@ -327,8 +327,9 @@ body {
   .movies-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
-/* Removes the bulky white square card frame */
 .movie-card {
+  display: block;
+  text-decoration: none;
   background: transparent;
   border: none;
   padding: 0;
@@ -336,6 +337,7 @@ body {
   box-shadow: none;
   transition: transform 0.25s ease;
 }
+
 
 .movie-card:hover {
   transform: translateY(-6px) scale(1.03);
