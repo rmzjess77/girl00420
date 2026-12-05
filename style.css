@@ -16,20 +16,15 @@
 body {
   margin: 0;
   padding: 20px 10px;
-  background-color: #a6b4f5; /* Matches the pastel periwinkle-pink sky */
+  background-color: #d6c2ff;
   background-image: url('glitter.gif');
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center center;
+  background-repeat: repeat;
+  background-size: 240px auto; /* Makes the stars smaller */
   background-attachment: fixed;
-  color: #fff5fa;
+  color: #5c1d52; /* Crisp dark berry text so it's readable on light pink boxes */
   font-family: 'Courier Prime', monospace;
   font-size: 14px;
 }
-
-
-
-
 
 
 .marquee-bar {
@@ -926,49 +921,69 @@ body {
   letter-spacing: 0.8px;
   margin-top: 12px;
 }
-/* === COOL PASTEL PINK + HINT OF PERIWINKLE BLUE THEME === */
 
-/* 1. Cool Orchid-Pink Boxes with a Soft Periwinkle Outer Glow */
+/* === BRIGHT LIGHT COTTON-CANDY PINK + TOUCH OF BABY BLUE === */
+
+/* 1. Light, Airy Cotton-Candy Pink Boxes */
 .box,
 .lace-box {
-  background: rgba(196, 134, 180, 0.94) !important; /* Cool pastel orchid-pink */
+  background: rgba(255, 214, 238, 0.94) !important; /* Bright, light pastel pink */
   border: 3px solid #ffffff !important;
-  outline: 2.5px solid #ffd6eb !important;
-  box-shadow: 0 0 20px rgba(180, 200, 255, 0.85), 0 6px 15px rgba(95, 75, 145, 0.35) !important;
+  outline: 2.5px solid #ffb3df !important;
+  box-shadow: 0 0 20px rgba(190, 210, 255, 0.9), 0 6px 15px rgba(130, 95, 165, 0.25) !important;
+  color: #5c1d52 !important;
 }
 
-/* 2. Glossy Baby-Pink Headers with a Subtle Periwinkle-Lilac Sheen */
+/* 2. Dark Berry-Plum Text & Braille Art so Everything Pops on Light Pink */
+.profile-details,
+.box-content p,
+.box-content p strong,
+.box-content h4,
+.ascii-art,
+.small-art,
+.divider-art,
+.blog-art {
+  color: #6b215e !important;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.85) !important;
+}
+
+.profile-name {
+  color: #b83b8e !important;
+  text-shadow: 2px 2px 0px #ffffff, 0 0 10px #c7d4ff !important;
+}
+
+/* 3. Glossy Baby-Pink & Periwinkle Headers */
 .box-header {
-  background: linear-gradient(180deg, #ffe6f5 0%, #ffb6e1 48%, #d98bc4 52%, #e6c2f5 100%) !important;
+  background: linear-gradient(180deg, #fff0f8 0%, #ffa6da 48%, #e884c3 52%, #ffd6f0 100%) !important;
   color: #5c1d52 !important;
-  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.9) !important;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.95) !important;
   border-bottom: 2px solid #ffffff !important;
 }
 
-/* 3. Top Marquee & Moon Banner with Pink-to-Periwinkle Gradient */
+/* 4. Light Pink-to-Baby-Blue Top Banner & Marquee */
 .marquee-bar {
-  background: linear-gradient(90deg, #fff5fa, #ffe6f5, #eef2ff, #ffe6f5, #fff5fa) !important;
-  border: 2px solid #ffb6e1 !important;
-  outline: 2px solid #c7d4ff !important; /* Subtle baby-blue outer trim */
-  color: #8f3b7d !important;
+  background: linear-gradient(90deg, #ffffff, #ffe6f5, #eef3ff, #ffe6f5, #ffffff) !important;
+  border: 2px solid #ffa6da !important;
+  outline: 2px solid #b8c9ff !important;
+  color: #8f3278 !important;
 }
 
 .network-banner {
-  background: linear-gradient(90deg, #ffd6eb, #e8d6ff, #d6e4ff) !important; /* Soft pink to baby blue */
+  background: linear-gradient(90deg, #ffe0f2, #edd9ff, #dce6ff) !important;
   border: 3px double #ffffff !important;
-  outline: 2px solid #ffb6e1 !important;
-  box-shadow: 0 0 18px rgba(199, 212, 255, 0.9) !important;
+  outline: 2px solid #ffa6da !important;
+  box-shadow: 0 0 18px rgba(184, 201, 255, 0.9) !important;
 }
 
 .network-banner h2 {
-  color: #7d3670 !important;
+  color: #7d2b6b !important;
 }
 
-/* 4. Contact Buttons with Dotted Baby-Blue Borders & Pink Hover */
+/* 5. Dotted Baby-Blue Contact Buttons */
 .contact-btn {
-  background: #fff7fc !important;
-  border: 2px dotted #a8bdff !important; /* Little pop of pastel blue */
-  color: #7d3670 !important;
+  background: #ffffff !important;
+  border: 2px dotted #9cb4ff !important;
+  color: #7d2b6b !important;
 }
 
 .contact-btn:hover {
@@ -976,32 +991,47 @@ body {
   color: #4a1540 !important;
 }
 
-/* 5. Record Player & Current Rotation in Matching Cool Pink/Lilac */
+/* 6. Light Pink Record Player & Current Rotation */
 .record-player {
-  background: linear-gradient(135deg, #b878a8 0%, #9c72b8 100%) !important;
-  border-color: #d6e4ff !important;
+  background: linear-gradient(135deg, #ffeaf6 0%, #e8eeff 100%) !important;
+  border: 2px dashed #b8c9ff !important;
 }
 
 .turntable {
-  background: #e6a1d2 !important;
-  outline-color: #a8bdff !important;
+  background: #ffb6e1 !important;
+  outline-color: #9cb4ff !important;
 }
 
 .status-pill {
-  background: #8f56a8 !important;
+  background: #b84d96 !important;
+}
+
+.track-name,
+.song-title {
+  color: #5c1d52 !important;
+}
+
+.artist-name,
+.song-artist {
+  color: #8f3b7d !important;
 }
 
 .fav-songs-header {
-  background: linear-gradient(90deg, #ffe6f5, #e6edff) !important;
-  color: #6b2660 !important;
-  border-color: #a8bdff !important;
+  background: linear-gradient(90deg, #fff0f8, #eef3ff) !important;
+  color: #6b215e !important;
+  border-color: #9cb4ff !important;
 }
 
 .song-list {
-  background: rgba(156, 102, 148, 0.85) !important;
+  background: rgba(255, 240, 250, 0.85) !important;
 }
 
 .song-item {
-  border-bottom-color: #c7d4ff !important;
+  border-bottom-color: #b8c9ff !important;
 }
+
+.song-item::after {
+  color: #b84d96 !important;
+}
+
 
