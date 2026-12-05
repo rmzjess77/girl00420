@@ -1177,3 +1177,31 @@ body,
 .song-item::after {
   color: #8093eb !important;
 }
+/* 1. Deeper Translucent Twilight-Lavender Tint ONLY on Boxes With Lace */
+.lace-box {
+  background: rgba(152, 128, 194, 0.74) !important;
+  background-color: rgba(152, 128, 194, 0.74) !important;
+}
+
+/* Keep text inside the lace boxes crisp light pink/white so it's easy to read */
+.lace-box .box-content p {
+  color: #fff5fa !important;
+}
+
+.lace-box .box-content p strong {
+  color: #ffe0f5 !important;
+}
+
+/* 2. Make All Braille Art Bold, Bright Pure White & Super Visible */
+.ascii-art,
+.small-art,
+.divider-art,
+.blog-art {
+  color: #ffffff !important;
+  font-weight: bold !important;
+  opacity: 1 !important;
+  text-shadow: 
+    0 0 2px #ffffff,
+    0 0 6px rgba(135, 110, 185, 0.95),
+    0 1px 3px rgba(92, 55, 135, 0.85) !important;
+}
