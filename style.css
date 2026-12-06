@@ -16,17 +16,16 @@
 body {
   margin: 0;
   padding: 20px 10px;
-  background-color: #0d0814;
-  background-image: 
-    linear-gradient(to bottom, transparent 88%, #0d0814 100%),
-    url('glitter.gif');
-  background-repeat: repeat, repeat;
-  background-size: 380px 675px, 380px auto; /* Hides the bottom edge of every tile */
+  background-color: #0d0814; 
+  background-image: url('glitter.gif'); 
+  background-repeat: repeat;
+  background-size: 380px auto; 
   background-attachment: fixed;
   color: #5c1d52;
   font-family: 'Courier Prime', monospace;
   font-size: 14px;
 }
+
 
 
 .marquee-bar {
