@@ -1270,3 +1270,114 @@ body {
   color: #7d3670 !important;
   font-weight: bold !important;
 }
+
+.scrapbook-board {
+  position: relative;
+  background-color: rgba(105, 82, 150, 0.48) !important;
+  background-image: 
+    radial-gradient(rgba(255, 182, 230, 0.65) 2px, transparent 2px),
+    radial-gradient(rgba(163, 224, 255, 0.55) 2px, transparent 2px) !important;
+  background-size: 24px 24px !important;
+  background-position: 0 0, 12px 12px !important;
+  border: 2px dashed #ffb3e6 !important;
+  border-radius: 12px !important;
+  padding: 24px 20px !important;
+  box-shadow: inset 0 0 18px rgba(35, 20, 65, 0.45) !important;
+  overflow: hidden;
+}
+
+
+.scrapbook-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 18px !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 650px) {
+  .scrapbook-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
+
+
+.polaroid {
+  position: relative;
+  background: #fff5fa !important;
+  padding: 8px 8px 22px 8px !important;
+  border-radius: 3px !important;
+  border: 1.5px solid #ffd6f0 !important;
+  box-shadow: 0 6px 14px rgba(24, 14, 46, 0.55) !important;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+}
+
+.polaroid:nth-child(1) { transform: rotate(-2.5deg); }
+.polaroid:nth-child(2) { transform: rotate(1.8deg); }
+.polaroid:nth-child(3) { transform: rotate(-1.5deg); }
+.polaroid:nth-child(4) { transform: rotate(2.2deg); }
+.polaroid:nth-child(5) { transform: rotate(-2deg); }
+.polaroid:nth-child(6) { transform: rotate(1.5deg); }
+
+.polaroid:hover {
+  transform: scale(1.07) rotate(0deg) !important;
+  box-shadow: 0 0 18px rgba(255, 153, 219, 0.9), 0 8px 18px rgba(24, 14, 46, 0.65) !important;
+  z-index: 10;
+}
+
+
+.polaroid::before {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-2deg);
+  width: 46px;
+  height: 14px;
+  background: rgba(255, 153, 219, 0.85);
+  box-shadow: 0 1px 3px rgba(35, 20, 65, 0.35);
+  z-index: 4;
+}
+
+.polaroid:nth-child(even)::before {
+  background: rgba(163, 224, 255, 0.85); /* Alternates baby-blue washi tape */
+  transform: translateX(-50%) rotate(2.5deg);
+}
+
+.polaroid img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  border-radius: 2px;
+}
+
+.polaroid-caption {
+  margin-top: 8px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #7d3670 !important;
+}
+
+
+.scrap-sticker {
+  position: absolute;
+  font-size: 18px;
+  color: #ffffff;
+  text-shadow: 0 0 6px rgba(255, 133, 208, 0.95), 0 2px 4px rgba(35, 20, 65, 0.75);
+  pointer-events: none;
+  user-select: none;
+  z-index: 5;
+}
+
+.st-1 { top: 6px; left: 10px; font-size: 13px; transform: rotate(-8deg); color: #ffd6f0; }
+.st-2 { top: 8px; right: 12px; font-size: 20px; transform: rotate(14deg); }
+.st-3 { bottom: 6px; left: 14px; font-size: 13px; transform: rotate(6deg); color: #ccf0ff; }
+.st-4 { bottom: 8px; right: 14px; font-size: 20px; transform: rotate(-12deg); }
+.st-5 { top: 48%; left: 4px; font-size: 15px; transform: rotate(-15deg); color: #fff0fa; }
+.st-6 { top: 46%; right: 5px; font-size: 18px; transform: rotate(12deg); }
