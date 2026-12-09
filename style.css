@@ -1389,7 +1389,7 @@ body {
   box-sizing: border-box !important;
 }
 
-/* Spreads the 6 Polaroids across the wider board (3x2 or 6x1) */
+
 .full-width .scrapbook-grid {
   grid-template-columns: repeat(6, 1fr) !important; /* All 6 Polaroids in one wide row! */
   gap: 16px !important;
@@ -1406,7 +1406,7 @@ body {
     grid-template-columns: repeat(2, 1fr) !important;
   }
 }
-/* Locks the 2-column layout so full-width scrapbook never stretches the blog box */
+
 .myspace-container {
   display: grid !important;
   grid-template-columns: 280px minmax(0, 1fr) !important;
@@ -1424,4 +1424,43 @@ body {
   grid-column: 1 / -1 !important;
   width: 100% !important;
   box-sizing: border-box !important;
+}
+
+
+.full-width .scrapbook-grid {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  overflow-x: auto !important;
+  overflow-y: visible !important;
+  gap: 22px !important;
+  padding: 14px 12px 20px 12px !important;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+
+.full-width .polaroid {
+  flex: 0 0 185px !important; /* Locks each Polaroid to 185px wide so none get squished */
+  scroll-snap-align: center;
+}
+
+
+.full-width .scrapbook-grid::-webkit-scrollbar {
+  height: 10px;
+}
+
+.full-width .scrapbook-grid::-webkit-scrollbar-track {
+  background: rgba(255, 240, 250, 0.35);
+  border-radius: 10px;
+}
+
+.full-width .scrapbook-grid::-webkit-scrollbar-thumb {
+  background: linear-gradient(90deg, #ffb6e6, #c9b3ff);
+  border-radius: 10px;
+  border: 2px solid #ffffff;
+}
+
+.full-width .scrapbook-grid::-webkit-scrollbar-thumb:hover {
+  background: #ff99db;
 }
