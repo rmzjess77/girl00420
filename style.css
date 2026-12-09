@@ -1381,3 +1381,28 @@ body {
 .st-4 { bottom: 8px; right: 14px; font-size: 20px; transform: rotate(-12deg); }
 .st-5 { top: 48%; left: 4px; font-size: 15px; transform: rotate(-15deg); color: #fff0fa; }
 .st-6 { top: 46%; right: 5px; font-size: 18px; transform: rotate(12deg); }
+
+
+.full-width {
+  grid-column: 1 / -1 !important; /* Stretches across both left & right columns */
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Spreads the 6 Polaroids across the wider board (3x2 or 6x1) */
+.full-width .scrapbook-grid {
+  grid-template-columns: repeat(6, 1fr) !important; /* All 6 Polaroids in one wide row! */
+  gap: 16px !important;
+}
+
+@media (max-width: 850px) {
+  .full-width .scrapbook-grid {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+}
+
+@media (max-width: 550px) {
+  .full-width .scrapbook-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
