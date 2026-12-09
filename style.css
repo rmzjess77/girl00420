@@ -1464,3 +1464,63 @@ body {
 .full-width .scrapbook-grid::-webkit-scrollbar-thumb:hover {
   background: #ff99db;
 }
+
+.myspace-container {
+  display: grid !important;
+  grid-template-columns: 280px minmax(0, 1fr) !important;
+  gap: 20px !important;
+  align-items: start !important;
+}
+
+@media (max-width: 768px) {
+  .myspace-container {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.full-width {
+  grid-column: 1 / -1 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.full-width .scrapbook-grid {
+  display: block !important;
+  overflow-x: auto !important;
+  overflow-y: visible !important;
+  padding: 16px 0 22px 0 !important;
+  -webkit-overflow-scrolling: touch;
+}
+
+.scrapbook-track {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  width: max-content;
+  gap: 24px;
+  padding-right: 24px;
+}
+
+.full-width .polaroid {
+  flex: 0 0 185px !important;
+}
+
+
+.full-width .scrapbook-grid::-webkit-scrollbar {
+  height: 10px;
+}
+
+.full-width .scrapbook-grid::-webkit-scrollbar-track {
+  background: rgba(255, 240, 250, 0.35);
+  border-radius: 10px;
+}
+
+.full-width .scrapbook-grid::-webkit-scrollbar-thumb {
+  background: linear-gradient(90deg, #ffb6e6, #c9b3ff);
+  border-radius: 10px;
+  border: 2px solid #ffffff;
+}
+
+.full-width .scrapbook-grid::-webkit-scrollbar-thumb:hover {
+  background: #ff99db;
+}
