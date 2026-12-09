@@ -1406,3 +1406,22 @@ body {
     grid-template-columns: repeat(2, 1fr) !important;
   }
 }
+/* Locks the 2-column layout so full-width scrapbook never stretches the blog box */
+.myspace-container {
+  display: grid !important;
+  grid-template-columns: 280px minmax(0, 1fr) !important;
+  gap: 20px !important;
+  align-items: start !important;
+}
+
+@media (max-width: 768px) {
+  .myspace-container {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.full-width {
+  grid-column: 1 / -1 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
