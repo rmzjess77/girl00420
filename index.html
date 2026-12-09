@@ -446,6 +446,31 @@
   setInterval(updateNowPlaying, 15000);
 </script>
 
+<script>
+  const scrapGrid = document.querySelector('.full-width .scrapbook-grid');
+  const scrapTrack = document.querySelector('.scrapbook-track');
 
+  if (scrapGrid && scrapTrack) {
+    window.addEventListener('load', () => {
+      const halfWidth = scrapTrack.scrollWidth / 2;
+      scrapGrid.scrollLeft = 2;
+
+      scrapGrid.addEventListener('scroll', () => {
+        if (scrapGrid.scrollLeft >= halfWidth) {
+          scrapGrid.scrollLeft -= halfWidth;
+        } else if (scrapGrid.scrollLeft <= 0) {
+          scrapGrid.scrollLeft += halfWidth;
+        }
+      });
+    });
+
+    scrapGrid.addEventListener('wheel', (e) => {
+      if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+        e.preventDefault();
+        scrapGrid.scrollLeft += e.deltaY;
+      }
+    }, { passive: false });
+  }
+</script>
 </body>
 </html>
