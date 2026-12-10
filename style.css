@@ -1529,3 +1529,9 @@ body {
   overflow: hidden;
 }
 
+/* Targets ONLY Looking for Alaska so it stays skinny and shows the full spine */
+.shelf-tier img[src*="alaska"] {
+  width: 16px !important;
+  height: 112px !important;
+  object-fit: fill !important;
+}
