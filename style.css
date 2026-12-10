@@ -1529,8 +1529,3 @@ body {
   overflow: hidden;
 }
 
-.book-item:has(img[src="alaska.jpeg"]) .book-spine {
-  width: 22px !important;
-  height: 112px !important;
-  object-fit: fill !important;
-}
