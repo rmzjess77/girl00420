@@ -1524,3 +1524,7 @@ body {
 .full-width .scrapbook-grid::-webkit-scrollbar-thumb:hover {
   background: #ff99db;
 }
+.box-header {
+  white-space: nowrap;
+  overflow: hidden;
+}
