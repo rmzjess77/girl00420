@@ -717,25 +717,25 @@ body {
   z-index: 5;
 }
 
-/* Keeps the hot-pink header stretching cleanly across the top */
+
 .lace-box .box-header {
   margin: 0 -14px;
   position: relative;
   z-index: 6;
 }
-/* Makes "About me:" and "my URL:" pop cleanly against the mauve box */
+
 .box-content p strong,
 .box-content a {
   color: #ffe6f2;
 }
-/* 1. Soften Top Marquee Bar to Match the Mauve Aesthetic */
+
 .marquee-bar {
   background: rgba(255, 230, 242, 0.92) !important;
   color: #7d2950 !important;
   border-color: var(--hot-pink) !important;
 }
 
-/* 2. Fix Invisible Contact Buttons (Berry-Plum Text on Soft Pastel Pink) */
+
 .contact-btn {
   background: linear-gradient(180deg, #fff5fa, #ffd6eb) !important;
   color: #7d2950 !important;
@@ -1528,29 +1528,7 @@ body {
   white-space: nowrap;
   overflow: hidden;
 }
-/* Real Cropped Book Spine Photos */
-.book-spine-img {
-  width: auto;
-  object-fit: cover;
-  border-radius: 2px 2px 0 0;
-  margin: 0 2px;
-  box-shadow: 2px 2px 6px rgba(15, 8, 30, 0.65);
-  transition: transform 0.2s ease;
-  cursor: pointer;
-}
 
-.tall-spine {
-  height: 124px;
-}
-
-.med-spine {
-  height: 108px; 
-}
-
-.book-spine-img:hover {
-  transform: translateY(-6px) scale(1.03);
-  z-index: 10;
-}
 
 .shelf-tier img[src*="alaska"],
 .shelf-tier img[src*="trisha"],
