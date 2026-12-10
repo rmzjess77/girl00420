@@ -1536,7 +1536,11 @@ body {
   object-fit: fill !important;
 }
 
-.book-cover {
+
+.book-item:has(img[src="alaska.jpeg"]) .book-cover {
   object-fit: cover !important;
   padding: 0 !important;
+  border: none !important;
+  clip-path: inset(6% 8% 6% 8%); /* Trims the white border off the image edges */
+  transform: scale(1.14) !important; /* Scales it back up so it fills the full size */
 }
