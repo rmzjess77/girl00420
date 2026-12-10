@@ -1529,12 +1529,3 @@ body {
   overflow: hidden;
 }
 
-
-.shelf-tier img[src*="alaska"],
-.shelf-tier img[src*="trisha"],
-.shelf-tier img[src*="catcher"],
-.book-spine-img {
-  width: 24px !important;
-  object-fit: fill !important; 
-  object-position: center center !important;
-}
