@@ -1540,14 +1540,23 @@ body {
 }
 
 .tall-spine {
-  height: 124px; /* Slightly taller hardcover */
+  height: 124px;
 }
 
 .med-spine {
-  height: 108px; /* Standard paperback height */
+  height: 108px; 
 }
 
 .book-spine-img:hover {
   transform: translateY(-6px) scale(1.03);
   z-index: 10;
+}
+
+.shelf-tier img[src*="alaska"],
+.shelf-tier img[src*="trisha"],
+.shelf-tier img[src*="catcher"],
+.book-spine-img {
+  width: 24px !important;
+  object-fit: fill !important; 
+  object-position: center center !important;
 }
