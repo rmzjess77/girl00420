@@ -1260,75 +1260,7 @@ display: none;
   background: #1ce0d0 !important;
   color: #0a0610 !important;
 }
-/* === Y2K 88x31 PIXEL BUTTON STRIP FOOTER === */
-.y2k-footer {
-  max-width: 960px;
-  margin: 4px auto 30px auto;
-  padding: 12px;
-  background: rgba(10, 6, 16, 0.88);
-  border: 2px solid #ffffff;
-  outline: 2px solid #1ce0d0;
-  border-radius: 12px;
-  box-shadow: 0 0 16px rgba(28, 224, 208, 0.55), 0 6px 16px rgba(0, 0, 0, 0.9);
-  text-align: center;
-}
 
-.button-wall {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: 8px;
-}
-
-/* Classic 88x31-Inspired Pixel Stamps */
-.pixel-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  height: 31px;
-  padding: 0 10px;
-  font-family: 'Pixelify Sans', sans-serif;
-  font-size: 11px;
-  font-weight: bold;
-  letter-spacing: 0.4px;
-  border-radius: 3px;
-  user-select: none;
-  box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.5), 0 2px 5px rgba(0, 0, 0, 0.8);
-}
-
-.badge-pink {
-  background: linear-gradient(180deg, #ff99db, #b84d96);
-  color: #ffffff;
-  border: 1.5px solid #ffffff;
-}
-
-.badge-teal {
-  background: linear-gradient(180deg, #1ce0d0, #0e6e66);
-  color: #ffffff;
-  border: 1.5px solid #ffffff;
-}
-
-.badge-black {
-  background: #0a0610;
-  color: #ffd6f0;
-  border: 1.5px dashed #ff99db;
-}
-
-.badge-plum {
-  background: linear-gradient(180deg, #5c2448, #240c1c);
-  color: #38f2e2;
-  border: 1.5px solid #1ce0d0;
-}
-
-.blinkie-img {
-  height: 31px;
-  width: auto;
-  image-rendering: pixelated;
-  border: 1px solid #ffffff;
-}
-
-/* === CLICKABLE PONY & STAR CONFETTI BURST === */
 #magic-pony {
   cursor: pointer;
   transition: transform 0.2s ease;
