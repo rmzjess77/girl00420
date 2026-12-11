@@ -505,5 +505,42 @@
     }, { passive: false });
   }
 </script>
+        <script>
+  // 1. Retro Visitor Counter
+  (function() {
+    const countEl = document.getElementById('visit-count');
+    if (countEl) {
+      let visits = localStorage.getItem('girl00420_visits');
+      visits = visits ? parseInt(visits, 10) + 1 : 420;
+      localStorage.setItem('girl00420_visits', visits);
+      countEl.textContent = String(visits).padStart(5, '0');
+    }
+  })();
+
+  // 2. Y2K Sparkle Cursor Trail
+  (function() {
+    const sparkles = ['✦', '✧', '♡', '⋆', '˚'];
+    const colors = ['#ffffff', '#ffb6e6', '#ffd6f0', '#b8d8ff'];
+    let lastTime = 0;
+
+    document.addEventListener('mousemove', (e) => {
+      const now = Date.now();
+      if (now - lastTime < 35) return;
+      lastTime = now;
+
+      const star = document.createElement('span');
+      star.className = 'cursor-sparkle';
+      star.textContent = sparkles[Math.floor(Math.random() * sparkles.length)];
+      star.style.left = (e.pageX + (Math.random() * 12 - 6)) + 'px';
+      star.style.top = (e.pageY + (Math.random() * 12 - 6)) + 'px';
+      star.style.color = colors[Math.floor(Math.random() * colors.length)];
+      star.style.fontSize = (Math.random() * 8 + 10) + 'px';
+
+      document.body.appendChild(star);
+      setTimeout(() => star.remove(), 750);
+    });
+  })();
+</script>
+
 </body>
 </html>
