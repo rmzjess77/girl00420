@@ -889,3 +889,22 @@ display: none;
 .polaroid-caption {
   color: #6b143b !important;
 }
+.cursor-sparkle {
+  position: absolute;
+  pointer-events: none;
+  user-select: none;
+  z-index: 9999;
+  text-shadow: 0 0 6px rgba(255, 153, 219, 0.95), 0 0 10px rgba(184, 216, 255, 0.85);
+  animation: sparkleFade 0.75s ease-out forwards;
+}
+
+@keyframes sparkleFade {
+  0% {
+    opacity: 1;
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.4) rotate(45deg);
+  }
+}
