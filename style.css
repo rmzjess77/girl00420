@@ -1205,37 +1205,58 @@ display: none;
 .mp3-screen {
   display: none !important;
 }
-/* === SUBTLE CYAN-TEAL STARLIGHT ACCENTS === */
+/* === RICH TURQUOISE-TEAL ACCENTS (NO WASHED-OUT WHITE) === */
 
-/* 1. Soft Teal-Cyan Outer Glow Behind Your Boxes (Matches the Teal Galaxy Stars) */
+/* 1. Vibrant Teal Outer Trim & Glow Around Every Box */
 .box,
 .lace-box {
+  outline: 2.5px solid #1ce0d0 !important;
   box-shadow:
-    0 0 16px rgba(255, 133, 208, 0.55),
-    0 0 26px rgba(125, 232, 224, 0.45),
+    0 0 14px rgba(28, 224, 208, 0.75),
+    0 0 26px rgba(255, 133, 208, 0.45),
     0 10px 28px rgba(0, 0, 0, 0.95) !important;
 }
 
-/* 2. Crisp Teal "ONLINE NOW!" Badge & Hover Glow on Contact Buttons */
+/* 2. Make "HTX / Cyberspace" & "About me:" Pop in Rich Turquoise-Teal */
+.profile-details,
+.box-content h3,
+.box-content h4,
+.lace-box .box-content strong {
+  color: #38f2e2 !important;
+  text-shadow: 0 0 6px rgba(28, 224, 208, 0.55) !important;
+}
+
+/* 3. Top Marquee Text & Moon Banner Phases in Glowing Teal */
+.marquee-bar {
+  color: #38f2e2 !important;
+  border-color: #1ce0d0 !important;
+  text-shadow: 0 0 6px rgba(28, 224, 208, 0.6) !important;
+}
+
+.network-banner h2 {
+  color: #38f2e2 !important;
+  text-shadow: 0 0 10px rgba(28, 224, 208, 0.85) !important;
+}
+
+/* 4. Teal Window Controls ([♥] / [_][□][X]), Online Badge & MP3 Player Trim */
+.window-controls {
+  color: #38f2e2 !important;
+  text-shadow: 0 0 6px rgba(28, 224, 208, 0.8) !important;
+}
+
 .online-badge {
-  color: #165e59 !important;
-  border-color: #7de8e0 !important;
-  box-shadow: 0 0 8px rgba(125, 232, 224, 0.75) !important;
-}
-
-.contact-btn:hover {
-  background: linear-gradient(90deg, #ff99db, #7de8e0) !important;
-  color: #0a0610 !important;
-}
-
-/* 3. Subtle Teal Starlight Tint in Your Braille Art & Player Glow */
-.ascii-art {
-  text-shadow:
-    0 0 4px rgba(255, 133, 208, 0.9),
-    0 0 9px rgba(125, 232, 224, 0.75),
-    0 1px 3px rgba(0, 0, 0, 0.95) !important;
+  background: #0b2927 !important;
+  color: #38f2e2 !important;
+  border: 1.5px solid #1ce0d0 !important;
+  box-shadow: 0 0 8px rgba(28, 224, 208, 0.7) !important;
 }
 
 .mini-mp3-player {
-  box-shadow: 0 0 14px rgba(125, 232, 224, 0.55), 0 6px 16px rgba(0, 0, 0, 0.9) !important;
+  outline: 2px solid #1ce0d0 !important;
+  box-shadow: 0 0 14px rgba(28, 224, 208, 0.75), 0 6px 16px rgba(0, 0, 0, 0.9) !important;
+}
+
+.mp3-btn:hover {
+  background: #1ce0d0 !important;
+  color: #0a0610 !important;
 }
