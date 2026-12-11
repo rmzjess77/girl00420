@@ -1193,3 +1193,15 @@ display: none;
   background: #ff99db;
   color: #0a0610;
 }
+/* Compact Top-Right Corner Player (Buttons Only) */
+.mini-mp3-player {
+  top: 18px !important;
+  bottom: auto !important;
+  right: 18px !important;
+  width: auto !important;
+  padding: 6px 8px !important;
+}
+
+.mp3-screen {
+  display: none !important;
+}
