@@ -427,7 +427,19 @@
 </div>
 </div>
         
-        
+<div class="mini-mp3-player">
+  <div class="mp3-screen">
+    <span class="mp3-label">♡ BG RADIO:</span>
+    <span id="mp3-title">01. no, the moon — teen suicide</span>
+  </div>
+  <div class="mp3-controls">
+    <button onclick="prevTrack()" class="mp3-btn" title="Previous">⏮</button>
+    <button onclick="togglePlay()" id="mp3-play-btn" class="mp3-btn" title="Play/Pause">▶</button>
+    <button onclick="nextTrack()" class="mp3-btn" title="Next">⏭</button>
+  </div>
+  <audio id="bg-audio"></audio>
+</div>
+
 <script>
   const LASTFM_USER = "pissjess".trim();
   const LASTFM_API_KEY = "481035ef1e9c10cd66b53faaca17f4e5".trim();
