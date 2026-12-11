@@ -523,18 +523,7 @@
   }
 </script>
         <script>
-  // 1. Retro Visitor Counter
-  (function() {
-    const countEl = document.getElementById('visit-count');
-    if (countEl) {
-      let visits = localStorage.getItem('girl00420_visits');
-      visits = visits ? parseInt(visits, 10) + 1 : 420;
-      localStorage.setItem('girl00420_visits', visits);
-      countEl.textContent = String(visits).padStart(5, '0');
-    }
-  })();
-
-  // 2. Y2K Sparkle Cursor Trail
+ 
   (function() {
     const sparkles = ['✦', '✧', '♡', '⋆', '˚'];
     const colors = ['#ffffff', '#ffb6e6', '#ffd6f0', '#b8d8ff'];
@@ -557,6 +546,63 @@
       setTimeout(() => star.remove(), 750);
     });
   })();
+</script>
+<script>
+  const playlist = [
+    { title: "01. chamber of reflections", src: "song1.mp3" },
+    { title: "02. Yes I'm Changing — Tame Impala", src: "song2.mp3" },
+    { title: "03. Two-Way Mirror — Loathe", src: "song3.mp3" },
+    { title: "04. Tu Tu Neurotic — The Hellp", src: "song4.mp3" }
+  ];
+
+  let currentTrack = 0;
+  let hasAutoStarted = false;
+  const audio = document.getElementById("bg-audio");
+  const titleEl = document.getElementById("mp3-title");
+  const playBtn = document.getElementById("mp3-play-btn");
+
+  function loadTrack(index) {
+    currentTrack = (index + playlist.length) % playlist.length;
+    audio.src = playlist[currentTrack].src;
+    titleEl.textContent = playlist[currentTrack].title;
+  }
+
+  function togglePlay() {
+    if (audio.paused) {
+      audio.play();
+      playBtn.textContent = "⏸";
+    } else {
+      audio.pause();
+      playBtn.textContent = "▶";
+    }
+  }
+
+  function nextTrack() {
+    loadTrack(currentTrack + 1);
+    audio.play();
+    playBtn.textContent = "⏸";
+  }
+
+  function prevTrack() {
+    loadTrack(currentTrack - 1);
+    audio.play();
+    playBtn.textContent = "⏸";
+  }
+
+
+  audio.addEventListener("ended", nextTrack);
+
+  
+  document.addEventListener("click", () => {
+    if (!hasAutoStarted && audio.paused) {
+      hasAutoStarted = true;
+      audio.play().then(() => {
+        playBtn.textContent = "⏸";
+      }).catch(() => {});
+    }
+  }, { once: true });
+
+  loadTrack(0);
 </script>
 
 </body>
