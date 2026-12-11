@@ -1088,3 +1088,49 @@ display: none;
   background-color: rgba(8, 5, 14, 0.82) !important;
   border: 2px dashed #ffb6e6 !important;
 }
+/* === SUBTLE BERRY-PLUM & PASTEL PINK COLOR ACCENTS === */
+
+/* 1. Brighten Window Controls ([♥] / [_][□][X]) & "HTX / Cyberspace" Text */
+.window-controls {
+  color: #ffb6e6 !important;
+  text-shadow: 0 0 6px rgba(255, 133, 208, 0.85) !important;
+}
+
+.profile-details {
+  color: #ffd6f0 !important;
+}
+
+/* 2. Add a Rich Berry-Plum Sheen to the Glossy Window Headers */
+.box-header {
+  background: linear-gradient(180deg, #5c2448 0%, #331127 48%, #1a0714 52%, #471a37 100%) !important;
+  color: #ffe6f5 !important;
+  border-bottom: 2px solid #ff99db !important;
+}
+
+/* 3. Add a Soft Plum-to-Pink Glow to the Top Moon Banner & Marquee */
+.network-banner {
+  background: linear-gradient(90deg, rgba(26, 10, 22, 0.94), rgba(92, 36, 72, 0.88), rgba(26, 10, 22, 0.94)) !important;
+  border: 3px double #ff99db !important;
+}
+
+.marquee-bar {
+  background: linear-gradient(90deg, #140710, #38142b, #140710) !important;
+  border-color: #ff99db !important;
+}
+
+/* 4. Give Contact Buttons & Shelf Edges a Subtle Berry-Plum Tint */
+.contact-btn {
+  background: linear-gradient(180deg, #2b1222 0%, #140710 100%) !important;
+  color: #ffe6f5 !important;
+  border: 1.5px solid #ff99db !important;
+}
+
+.contact-btn:hover {
+  background: linear-gradient(90deg, #ff99db, #d4a3ff) !important;
+  color: #140710 !important;
+}
+
+.shelf-tier {
+  border-bottom: 10px solid #2e1425 !important;
+  box-shadow: 0 2px 0 #ff99db, 0 6px 12px #000000 !important;
+}
