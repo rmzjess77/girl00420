@@ -1260,3 +1260,112 @@ display: none;
   background: #1ce0d0 !important;
   color: #0a0610 !important;
 }
+/* === Y2K 88x31 PIXEL BUTTON STRIP FOOTER === */
+.y2k-footer {
+  max-width: 960px;
+  margin: 4px auto 30px auto;
+  padding: 12px;
+  background: rgba(10, 6, 16, 0.88);
+  border: 2px solid #ffffff;
+  outline: 2px solid #1ce0d0;
+  border-radius: 12px;
+  box-shadow: 0 0 16px rgba(28, 224, 208, 0.55), 0 6px 16px rgba(0, 0, 0, 0.9);
+  text-align: center;
+}
+
+.button-wall {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Classic 88x31-Inspired Pixel Stamps */
+.pixel-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 31px;
+  padding: 0 10px;
+  font-family: 'Pixelify Sans', sans-serif;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 0.4px;
+  border-radius: 3px;
+  user-select: none;
+  box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.5), 0 2px 5px rgba(0, 0, 0, 0.8);
+}
+
+.badge-pink {
+  background: linear-gradient(180deg, #ff99db, #b84d96);
+  color: #ffffff;
+  border: 1.5px solid #ffffff;
+}
+
+.badge-teal {
+  background: linear-gradient(180deg, #1ce0d0, #0e6e66);
+  color: #ffffff;
+  border: 1.5px solid #ffffff;
+}
+
+.badge-black {
+  background: #0a0610;
+  color: #ffd6f0;
+  border: 1.5px dashed #ff99db;
+}
+
+.badge-plum {
+  background: linear-gradient(180deg, #5c2448, #240c1c);
+  color: #38f2e2;
+  border: 1.5px solid #1ce0d0;
+}
+
+.blinkie-img {
+  height: 31px;
+  width: auto;
+  image-rendering: pixelated;
+  border: 1px solid #ffffff;
+}
+
+/* === CLICKABLE PONY & STAR CONFETTI BURST === */
+#magic-pony {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+#magic-pony:hover {
+  transform: scale(1.08) rotate(-4deg);
+  filter: drop-shadow(0 0 8px rgba(255, 153, 219, 0.95));
+}
+
+.pony-bounce {
+  animation: ponyJump 0.45s ease;
+}
+
+@keyframes ponyJump {
+  0%, 100% { transform: translateY(0) scale(1); }
+  40% { transform: translateY(-14px) scale(1.12) rotate(6deg); }
+  70% { transform: translateY(-4px) scale(0.98) rotate(-3deg); }
+}
+
+.pony-confetti {
+  position: absolute;
+  font-size: 15px;
+  pointer-events: none;
+  user-select: none;
+  z-index: 9999;
+  text-shadow: 0 0 6px currentColor;
+  animation: confettiBurst 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes confettiBurst {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(0.6) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--tx), var(--ty)) scale(1.2) rotate(180deg);
+  }
+}
