@@ -963,3 +963,25 @@ display: none;
   opacity: 1;
   transform: translateX(-50%) translateY(0);
 }
+
+@media (max-width: 900px) {
+  .myspace-container {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.myspace-container > div {
+  min-width: 0;
+}
+
+
+.bookcase {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.shelf-tier {
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
