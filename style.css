@@ -826,3 +826,45 @@ background: #ff99db;
 .hidden {
 display: none;
 }
+
+
+
+.box-content h3,
+.box-content h4,
+.lace-box h3,
+.lace-box h4,
+.lace-box .box-content strong {
+  color: #ffd6f0 !important;
+  text-shadow: 0 1px 3px rgba(35, 20, 58, 0.85) !important;
+}
+
+
+.box-header,
+.window-controls {
+  color: #6b143b !important;
+}
+
+.mood-box {
+  color: #6b143b !important;
+  border-color: #7d2950 !important;
+}
+
+.contact-btn {
+  color: #6b143b !important;
+  border-color: #9e3a68 !important;
+}
+
+.contact-btn:hover {
+  background: #7d2950 !important;
+  color: #fff5fa !important;
+}
+
+.online-badge {
+  color: #6b143b !important;
+  border-color: #9e3a68 !important;
+}
+
+.shelf-label {
+  color: #6b143b !important;
+  border-color: #9e3a68 !important;
+}
