@@ -474,7 +474,7 @@ margin-left: -14px;
 .crystal-cluster .shelf-sticker:first-child {
 margin-left: 0;
 }
-/* === RECORD PLAYER & CURRENT ROTATION === */
+
 .record-player {
 display: flex;
 flex-direction: column;
@@ -637,7 +637,7 @@ font-size: 11.5px;
 color: #ffd6f0;
 text-shadow: 0 1px 3px rgba(35, 20, 58, 0.85);
 }
-/* === TOP MOVIES & REWATCHES === */
+
 .movies-grid {
 display: grid;
 grid-template-columns: repeat(4, 1fr);
@@ -712,7 +712,6 @@ font-size: 12px;
 letter-spacing: 1px;
 text-shadow: 0 1px 3px rgba(35, 20, 58, 0.85);
 }
-/* === DIGITAL SCRAPBOOK & CIRCULAR INFINITE REEL === */
 .scrapbook-board {
 position: relative;
 background-color: rgba(105, 82, 150, 0.48);
@@ -867,4 +866,26 @@ display: none;
 .shelf-label {
   color: #6b143b !important;
   border-color: #9e3a68 !important;
+}
+
+.marquee-bar,
+.network-banner h2 {
+  color: #6b143b !important;
+}
+
+.profile-name {
+  text-shadow: 2px 2px 0px #6b143b, 0 0 14px #ffb3e6 !important;
+}
+
+.fav-songs-header {
+  color: #6b143b !important;
+  border-color: #9e3a68 !important;
+}
+
+.turntable {
+  outline: 2.5px solid #9e3a68 !important;
+}
+
+.polaroid-caption {
+  color: #6b143b !important;
 }
