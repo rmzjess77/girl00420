@@ -1042,7 +1042,7 @@ body {
   z-index: 9990;
   image-rendering: pixelated;
   mix-blend-mode: screen;
-  filter: invert(1) sepia(0.25) hue-rotate(285deg) saturate(1.4) brightness(1.45) drop-shadow(0 0 10px rgba(255, 194, 230, 0.95));
+  filter: grayscale(1) invert(1) sepia(1) hue-rotate(295deg) saturate(3.2) brightness(1.05) drop-shadow(0 0 8px rgba(255, 133, 194, 0.9));
   opacity: 0.9;
 }
 
