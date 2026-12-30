@@ -635,6 +635,49 @@
       });
     }
   </script>
+<script>
+  (function() {
+    const pattern = [
+      "11111111111111..",
+      "11............11",
+      "11........11..11",
+      "11......1111....",
+      "11....111..11...",
+      "11...11.11.11...",
+      "11..111..11.....",
+      "11.11..111......",
+      "11.11.11........",
+      "11.11.1111......",
+      "11..11...11.....",
+      "11...11111......",
+      "11..............",
+      "11..............",
+      "11..............",
+      "................"
+    ];
 
+    function makeSwirl(color) {
+      const c = document.createElement("canvas");
+      c.width = 64;
+      c.height = 64;
+      const ctx = c.getContext("2d");
+      ctx.fillStyle = color;
+      for (let y = 0; y < 16; y++) {
+        for (let x = 0; x < 16; x++) {
+          if (pattern[y][x] === "1") {
+            ctx.fillRect(x * 4, y * 4, 4, 4);
+          }
+        }
+      }
+      return `url(${c.toDataURL()})`;
+    }
+
+    const pinkSwirl = makeSwirl("#ff5ca8");
+    const purpleSwirl = makeSwirl("#b88cff");
+
+    document.documentElement.style.setProperty("--swirl-pink", pinkSwirl);
+    document.documentElement.style.setProperty("--swirl-purple", purpleSwirl);
+  })();
+</script>
 </body>
 </html>
