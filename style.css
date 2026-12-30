@@ -1113,7 +1113,73 @@ body {
     0 0 12px rgba(255, 117, 184, 0.95),
     0 0 20px rgba(184, 148, 255, 0.8) !important;
 }
+.box,
+.lace-box {
+  border-color: #ff73b9 !important;
+  box-shadow:
+    0 0 20px rgba(255, 115, 185, 0.85),
+    0 0 38px rgba(184, 148, 255, 0.45),
+    0 8px 20px rgba(13, 8, 20, 0.55) !important;
+}
 
+.box-header {
+  background: linear-gradient(180deg, #ffadd6 0%, #ff73b9 48%, #f059a5 52%, #ff99cc 100%) !important;
+  color: #ffffff !important;
+  text-shadow: 1px 1px 0px #b8256f, 0 0 8px rgba(255, 255, 255, 0.65) !important;
+}
+
+.window-controls {
+  color: #ffffff !important;
+}
+
+.marquee-bar {
+  border-color: #ff73b9 !important;
+  color: #c92678 !important;
+  box-shadow: 0 0 16px rgba(255, 115, 185, 0.75) !important;
+}
+
+.network-banner {
+  outline-color: #ff73b9 !important;
+  box-shadow:
+    0 0 20px rgba(255, 255, 255, 0.9),
+    0 0 36px rgba(255, 115, 185, 0.9),
+    0 0 52px rgba(184, 148, 255, 0.6) !important;
+}
+
+.profile-pic {
+  border-color: #ff73b9 !important;
+}
+
+.profile-name {
+  color: #e0368c !important;
+  text-shadow:
+    0 0 6px #ffffff,
+    0 0 14px #ff73b9,
+    0 0 22px #ffb8dc !important;
+}
+
+.contact-btn {
+  border-color: #ff73b9 !important;
+  color: #b8256f !important;
+}
+
+.contact-btn:hover {
+  background: linear-gradient(90deg, #ff73b9, #9ec8ff) !important;
+  color: #ffffff !important;
+}
+
+.ascii-art {
+  color: #e0368c !important;
+  text-shadow:
+    0 0 5px #ffffff,
+    0 0 12px rgba(255, 115, 185, 0.95),
+    0 0 20px rgba(184, 148, 255, 0.75) !important;
+}
+
+.mini-mp3-player {
+  border-color: #ff73b9 !important;
+  box-shadow: 0 0 16px rgba(255, 115, 185, 0.8), 0 4px 12px rgba(185, 58, 118, 0.25) !important;
+}
 .hidden {
   display: none;
 }
