@@ -1033,45 +1033,45 @@ body {
     transform: translateY(16px) scale(0.4) rotate(45deg);
   }
 }
-
 .page-swirl {
   position: fixed;
-  width: 170px;
+  width: 240px;
   height: auto;
   pointer-events: none;
   user-select: none;
   z-index: 9990;
-  opacity: 0.92;
-  filter: drop-shadow(0 0 8px rgba(255, 117, 184, 0.8));
+  mix-blend-mode: screen;
+  filter: invert(1) hue-rotate(175deg) saturate(2.4) brightness(1.15) drop-shadow(0 0 8px rgba(255, 133, 194, 0.9));
+  opacity: 0.95;
 }
 
 .page-swirl.top-left {
-  top: 10px;
-  left: 10px;
+  top: -15px;
+  left: -15px;
 }
 
 .page-swirl.top-right {
-  top: 10px;
-  right: 10px;
+  top: -15px;
+  right: -15px;
   transform: scaleX(-1);
 }
 
 .page-swirl.bottom-left {
-  bottom: 10px;
-  left: 10px;
+  bottom: -15px;
+  left: -15px;
   transform: scaleY(-1);
 }
 
 .page-swirl.bottom-right {
-  bottom: 10px;
-  right: 10px;
+  bottom: -15px;
+  right: -15px;
   transform: scale(-1, -1);
 }
 
 @media (max-width: 900px) {
   .page-swirl {
-    width: 95px;
-    opacity: 0.65;
+    width: 140px;
+    opacity: 0.75;
   }
 }
 
