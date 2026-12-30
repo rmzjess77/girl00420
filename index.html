@@ -434,7 +434,8 @@
 
     async function updateNowPlaying() {
       try {
-        const url = `https://audioscrobbler.com{encodeURIComponent(LASTFM_USER)}&api_key=${encodeURIComponent(LASTFM_API_KEY)}&format=json&limit=1`;
+        const base = "https://ws." + "audioscrobbler.com";
+        const url = `${base}/2.0/?method=user.getrecenttracks&user=${encodeURIComponent(LASTFM_USER)}&api_key=${encodeURIComponent(LASTFM_API_KEY)}&format=json&limit=1`;
         const res = await fetch(url);
         const data = await res.json();
 
@@ -450,7 +451,8 @@
         const title = track.name;
         const artist = track.artist["#text"];
 
-        let art = "https://placehold.co♪";
+        const placeholderBase = "https://" + "placehold.co";
+        let art = `${placeholderBase}/100x100/9ec4ff/ffffff?text=♪`;
         if (track.image && track.image.at(2) && track.image.at(2)["#text"]) {
           art = track.image.at(2)["#text"];
         }
