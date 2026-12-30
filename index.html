@@ -454,9 +454,16 @@
         const spotify = json.data.spotify;
 
         if (spotify) {
-          document.getElementById("track-name").textContent = spotify.song;
-          document.getElementById("artist-name").textContent = spotify.artist;
-          document.getElementById("album-art").src = spotify.album_art_url;
+          const trackData = {
+            song: spotify.song,
+            artist: spotify.artist,
+            art: spotify.album_art_url
+          };
+          localStorage.setItem("girl00420_last_spotify", JSON.stringify(trackData));
+
+          document.getElementById("track-name").textContent = trackData.song;
+          document.getElementById("artist-name").textContent = trackData.artist;
+          document.getElementById("album-art").src = trackData.art;
 
           disc.classList.add("spinning");
           arm.classList.add("playing");
@@ -464,9 +471,19 @@
         } else {
           disc.classList.remove("spinning");
           arm.classList.remove("playing");
-          status.textContent = "⏸ NOT SPINNING";
-          document.getElementById("track-name").textContent = "Nothing spinning rn";
-          document.getElementById("artist-name").textContent = "girl00420 offline ♡";
+
+          const saved = localStorage.getItem("girl00420_last_spotify");
+          if (saved) {
+            const last = JSON.parse(saved);
+            document.getElementById("track-name").textContent = last.song;
+            document.getElementById("artist-name").textContent = last.artist;
+            document.getElementById("album-art").src = last.art;
+            status.textContent = "💿 LAST PLAYED";
+          } else {
+            status.textContent = "⏸ NOT SPINNING";
+            document.getElementById("track-name").textContent = "Nothing spinning rn";
+            document.getElementById("artist-name").textContent = "girl00420 offline ♡";
+          }
         }
       } catch (err) {
         document.getElementById("track-name").textContent = "Spotify Offline";
@@ -476,6 +493,8 @@
 
     updateSpotifyNowPlaying();
     setInterval(updateSpotifyNowPlaying, 10000);
+
+
 
     const scrapGrid = document.querySelector(".full-width .scrapbook-grid");
     const scrapTrack = document.querySelector(".scrapbook-track");
