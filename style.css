@@ -1188,7 +1188,81 @@ body {
     0 0 16px rgba(255, 71, 163, 0.9),
     0 0 26px rgba(255, 115, 185, 0.75) !important;
 }
+body {
+  background-color: #0b0510 !important;
+  background-image:
+    radial-gradient(circle at 50% 25%, rgba(255, 115, 185, 0.12), rgba(8, 3, 14, 0.72)),
+    url('glitter.gif') !important;
+}
 
+.box,
+.lace-box {
+  background: rgba(36, 15, 34, 0.8) !important;
+  color: #ffeaf5 !important;
+}
+
+.box-content p,
+.box-content h4,
+.profile-details,
+.profile-details em,
+.track-name,
+.song-title,
+.movie-title {
+  color: #ffeaf5 !important;
+  text-shadow: 0 1px 3px rgba(15, 4, 14, 0.9) !important;
+}
+
+.box-content h3,
+.box-content h4,
+.box-content p strong,
+.box-content a,
+.artist-name,
+.song-artist {
+  color: #ff99cf !important;
+}
+
+.marquee-bar {
+  background: linear-gradient(90deg, #260f24, #42193e, #2b183d, #42193e, #260f24) !important;
+  color: #ffd6eb !important;
+}
+
+.network-banner {
+  background: linear-gradient(90deg, rgba(38, 15, 36, 0.88), rgba(74, 30, 68, 0.86), rgba(44, 26, 66, 0.88)) !important;
+}
+
+.contact-btn {
+  background: linear-gradient(180deg, #3b1738 0%, #210b1f 100%) !important;
+  color: #ffeaf5 !important;
+}
+
+.contact-btn:hover {
+  background: linear-gradient(90deg, #ff73b9, #9ec8ff) !important;
+  color: #160715 !important;
+}
+
+.bookcase,
+.record-player,
+.song-list,
+.scrapbook-board {
+  background-color: rgba(24, 9, 23, 0.78) !important;
+}
+
+.shelf-tier {
+  background: linear-gradient(180deg, rgba(255, 115, 185, 0.14) 0%, rgba(18, 6, 17, 0.45) 100%) !important;
+}
+
+.song-item:hover {
+  background: rgba(255, 115, 185, 0.18) !important;
+}
+
+.mini-mp3-player {
+  background: rgba(36, 15, 34, 0.9) !important;
+}
+
+.mp3-btn {
+  background: linear-gradient(180deg, #3b1738 0%, #210b1f 100%) !important;
+  color: #ffeaf5 !important;
+}
 .hidden {
   display: none;
 }
