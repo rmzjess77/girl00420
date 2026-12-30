@@ -1180,6 +1180,15 @@ body {
   border-color: #ff73b9 !important;
   box-shadow: 0 0 16px rgba(255, 115, 185, 0.8), 0 4px 12px rgba(185, 58, 118, 0.25) !important;
 }
+.ascii-art {
+  color: #ff47a3 !important;
+  text-shadow:
+    0 0 2px #ffffff,
+    0 0 8px #ff73b9,
+    0 0 16px rgba(255, 71, 163, 0.9),
+    0 0 26px rgba(255, 115, 185, 0.75) !important;
+}
+
 .hidden {
   display: none;
 }
