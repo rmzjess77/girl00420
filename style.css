@@ -1,9 +1,9 @@
 @import url('https://googleapis.com');
 
 :root {
-  --light-pink: #ffb3db;
-  --hot-swirl: #ff5ca8;
-  --soft-purple: #c59eff;
+  --hot-pink: #ff69b4;
+  --light-pink: #ffcce6;
+  --soft-purple: #d4b8ff;
   --baby-blue: #9ec8ff;
   --berry-text: #7d194b;
 }
@@ -16,9 +16,9 @@
 body {
   margin: 0;
   padding: 20px 10px;
-  background-color: #160a1e;
+  background-color: #14091c;
   background-image:
-    radial-gradient(circle at 50% 25%, rgba(255, 182, 224, 0.22), rgba(18, 8, 26, 0.45)),
+    radial-gradient(circle at 50% 25%, rgba(255, 182, 224, 0.2), rgba(16, 8, 24, 0.45)),
     url('glitter.gif');
   background-repeat: no-repeat, repeat;
   background-size: cover, 380px auto;
@@ -56,7 +56,7 @@ body {
 .marquee-bar {
   max-width: 960px;
   margin: 0 auto 18px auto;
-  background: linear-gradient(90deg, #ffe6f3, #ffcce8, #ebd9ff, #ffcce8, #ffe6f3);
+  background: linear-gradient(90deg, #ffe8f4, #ffcce6, #ebd9ff, #ffcce6, #ffe8f4);
   border: 2.5px solid #ff75b8;
   outline: 2px solid #ffffff;
   border-radius: 14px;
@@ -69,13 +69,13 @@ body {
 }
 
 .network-banner {
-  border: 4px double #ffffff;
+  border: 3px double #ffffff;
   outline: 2.5px solid #ff75b8;
   border-radius: 14px;
   padding: 14px;
   text-align: center;
   margin-bottom: 20px;
-  background: linear-gradient(90deg, rgba(255, 204, 232, 0.92), rgba(230, 212, 255, 0.92), rgba(204, 228, 255, 0.92));
+  background: linear-gradient(90deg, rgba(255, 204, 232, 0.92), rgba(228, 208, 255, 0.92), rgba(204, 228, 255, 0.92));
   box-shadow: 0 0 18px rgba(255, 153, 212, 0.75);
 }
 
@@ -89,18 +89,16 @@ body {
 
 .box,
 .lace-box {
-  position: relative;
   background: rgba(255, 224, 240, 0.9);
   backdrop-filter: blur(6px);
   -webkit-backdrop-filter: blur(6px);
-  border: 5px solid #ff85c2;
-  outline: 2.5px solid #ffffff;
+  border: 3.5px solid #ff85c2;
+  outline: 2px solid #ffffff;
   border-radius: 14px;
   box-shadow:
-    inset 0 0 0 2px #fff0f8,
-    0 0 20px rgba(255, 133, 194, 0.7),
-    0 0 30px rgba(158, 200, 255, 0.45),
-    0 8px 20px rgba(20, 8, 30, 0.55);
+    0 0 18px rgba(255, 133, 194, 0.7),
+    0 0 28px rgba(158, 200, 255, 0.45),
+    0 8px 20px rgba(13, 8, 20, 0.6);
   margin-bottom: 20px;
   overflow: hidden;
   color: var(--berry-text);
@@ -120,8 +118,6 @@ body {
   text-shadow: 0 1px 0 rgba(255, 255, 255, 0.9);
   white-space: nowrap;
   overflow: hidden;
-  position: relative;
-  z-index: 6;
 }
 
 .window-controls {
@@ -131,9 +127,7 @@ body {
 }
 
 .box-content {
-  padding: 22px 20px;
-  position: relative;
-  z-index: 2;
+  padding: 14px;
 }
 
 .box-content p,
@@ -151,11 +145,8 @@ body {
 }
 
 .lace-box {
+  position: relative;
   padding: 0 14px 16px 14px;
-}
-
-.lace-box .box-header {
-  margin: 0 -14px;
 }
 
 .lace-box::before,
@@ -164,57 +155,53 @@ body {
   display: block;
   position: absolute;
   top: 34px;
-  width: 72px;
-  height: 72px;
-  background-repeat: no-repeat;
-  background-size: contain;
-  image-rendering: pixelated;
-  filter: drop-shadow(0 0 3px rgba(255, 255, 255, 0.9));
+  bottom: 0;
+  width: 110px;
+  background-image: url('lace.png'), url('lace.png');
+  background-repeat: repeat-y, repeat-y;
+  background-position: center 0px, center 120px;
+  background-size: 100% 240px, 100% 240px;
+  filter: sepia(0.3) hue-rotate(295deg) saturate(1.6) brightness(1.08) drop-shadow(0 0 3px rgba(255, 133, 208, 0.65));
+  opacity: 0.92;
   pointer-events: none;
   z-index: 5;
 }
 
 .lace-box::before {
-  left: 3px;
-  background-image: var(--swirl-pink);
+  left: -46px;
 }
 
 .lace-box::after {
-  right: 3px;
+  right: -46px;
   transform: scaleX(-1);
-  background-image: var(--swirl-purple);
 }
 
 .lace-box .box-content {
   position: static;
 }
 
-.lace-box .box-content::before,
 .lace-box .box-content::after {
   content: "";
   display: block;
   position: absolute;
-  bottom: 3px;
-  width: 72px;
-  height: 72px;
-  background-repeat: no-repeat;
-  background-size: contain;
-  image-rendering: pixelated;
-  filter: drop-shadow(0 0 3px rgba(255, 255, 255, 0.9));
+  left: 0;
+  right: 0;
+  bottom: -49px;
+  height: 110px;
+  background-image: url('lace-bottom.png'), url('lace-bottom.png');
+  background-repeat: repeat-x, repeat-x;
+  background-position: 0px center, 120px center;
+  background-size: 240px 100%, 240px 100%;
+  filter: sepia(0.3) hue-rotate(295deg) saturate(1.6) brightness(1.08) drop-shadow(0 0 3px rgba(255, 133, 208, 0.65));
+  opacity: 0.92;
   pointer-events: none;
   z-index: 5;
 }
 
-.lace-box .box-content::before {
-  left: 3px;
-  transform: scaleY(-1);
-  background-image: var(--swirl-purple);
-}
-
-.lace-box .box-content::after {
-  right: 3px;
-  transform: scale(-1, -1);
-  background-image: var(--swirl-pink);
+.lace-box .box-header {
+  margin: 0 -14px;
+  position: relative;
+  z-index: 6;
 }
 
 .profile-pic-wrap {
@@ -1044,6 +1031,47 @@ body {
   100% {
     opacity: 0;
     transform: translateY(16px) scale(0.4) rotate(45deg);
+  }
+}
+
+.page-swirl {
+  position: fixed;
+  width: 170px;
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+  z-index: 9990;
+  opacity: 0.92;
+  filter: drop-shadow(0 0 8px rgba(255, 117, 184, 0.8));
+}
+
+.page-swirl.top-left {
+  top: 10px;
+  left: 10px;
+}
+
+.page-swirl.top-right {
+  top: 10px;
+  right: 10px;
+  transform: scaleX(-1);
+}
+
+.page-swirl.bottom-left {
+  bottom: 10px;
+  left: 10px;
+  transform: scaleY(-1);
+}
+
+.page-swirl.bottom-right {
+  bottom: 10px;
+  right: 10px;
+  transform: scale(-1, -1);
+}
+
+@media (max-width: 900px) {
+  .page-swirl {
+    width: 95px;
+    opacity: 0.65;
   }
 }
 
