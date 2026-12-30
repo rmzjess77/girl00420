@@ -1076,6 +1076,84 @@ body {
     opacity: 0.75;
   }
 }
+/* === ELECTRIC Y2K NEON GLOW OVERLAY === */
+
+.box,
+.lace-box {
+  border-color: #ff47b8 !important;
+  box-shadow:
+    0 0 14px rgba(255, 46, 166, 0.85),
+    0 0 32px rgba(0, 245, 233, 0.55),
+    0 0 50px rgba(196, 77, 255, 0.45),
+    0 8px 22px rgba(13, 8, 20, 0.7) !important;
+}
+
+.box-header {
+  background: linear-gradient(180deg, #ff70cb 0%, #ff2ea6 48%, #d91487 52%, #9d4edd 100%) !important;
+  color: #ffffff !important;
+  text-shadow: 0 0 8px #ffffff, 0 0 14px #ff2ea6 !important;
+  box-shadow: 0 0 14px rgba(255, 46, 166, 0.75) !important;
+}
+
+.window-controls {
+  color: #70fff8 !important;
+  text-shadow: 0 0 8px #00f5e9 !important;
+}
+
+.marquee-bar {
+  border-color: #ff2ea6 !important;
+  box-shadow: 0 0 14px rgba(255, 46, 166, 0.85), 0 0 28px rgba(0, 245, 233, 0.5) !important;
+  color: #c90076 !important;
+  text-shadow: 0 0 6px rgba(255, 112, 203, 0.7) !important;
+}
+
+.network-banner {
+  border-color: #00f5e9 !important;
+  outline-color: #ff2ea6 !important;
+  box-shadow: 0 0 18px rgba(0, 245, 233, 0.75), 0 0 32px rgba(255, 46, 166, 0.65) !important;
+}
+
+.network-banner h2 {
+  color: #b8006b !important;
+  text-shadow: 0 0 8px #ffffff, 0 0 14px #00f5e9 !important;
+}
+
+.profile-name {
+  color: #d9007f !important;
+  text-shadow: 0 0 6px #ffffff, 0 0 14px #ff2ea6, 0 0 24px #c44dff !important;
+}
+
+.online-badge {
+  background: #0b292c !important;
+  border-color: #00f5e9 !important;
+  color: #5efcf4 !important;
+  box-shadow: 0 0 12px rgba(0, 245, 233, 0.9) !important;
+}
+
+.contact-btn {
+  border-color: #ff2ea6 !important;
+  box-shadow: 0 0 10px rgba(255, 46, 166, 0.5) !important;
+}
+
+.contact-btn:hover {
+  background: linear-gradient(90deg, #ff2ea6, #00f5e9) !important;
+  color: #0d0814 !important;
+  box-shadow: 0 0 16px rgba(0, 245, 233, 0.9), 0 0 22px rgba(255, 46, 166, 0.8) !important;
+}
+
+.ascii-art {
+  color: #d9007f !important;
+  text-shadow: 0 0 4px #ffffff, 0 0 10px #ff2ea6, 0 0 18px rgba(0, 245, 233, 0.75) !important;
+}
+
+.page-swirl {
+  filter: invert(1) sepia(0.25) hue-rotate(285deg) saturate(2.1) brightness(1.4) drop-shadow(0 0 12px rgba(255, 46, 166, 0.95)) drop-shadow(0 0 22px rgba(196, 77, 255, 0.7)) !important;
+}
+
+.mini-mp3-player {
+  border-color: #ff2ea6 !important;
+  box-shadow: 0 0 14px rgba(255, 46, 166, 0.85), 0 0 24px rgba(0, 245, 233, 0.65) !important;
+}
 
 .hidden {
   display: none;
