@@ -1055,3 +1055,169 @@ body {
 .hidden {
   display: none;
 }
+body {
+  background-color: #d8d4ff !important;
+  background-image:
+    radial-gradient(circle at 50% 20%, rgba(235, 244, 255, 0.8) 0%, rgba(214, 200, 255, 0.72) 55%, rgba(176, 198, 255, 0.82) 100%),
+    url('glitter.gif') !important;
+  color: #46266b !important;
+}
+
+.marquee-bar {
+  background: linear-gradient(90deg, #f5f8ff, #ece4ff, #ffe8f4, #ece4ff, #f5f8ff) !important;
+  border-color: #9ec4ff !important;
+  outline-color: #d4b8ff !important;
+  color: #563285 !important;
+}
+
+.network-banner {
+  border-color: #b8a3ff !important;
+  outline-color: #9ec4ff !important;
+  background: linear-gradient(90deg, #eef4ff, #efe6ff, #ffeaf5) !important;
+}
+
+.network-banner h2 {
+  color: #6b3fa0 !important;
+}
+
+.box,
+.lace-box {
+  background: rgba(248, 245, 255, 0.92) !important;
+  border: 8px solid #b8a8ff !important;
+  outline: 2.5px solid #9ec4ff !important;
+  box-shadow:
+    inset 0 0 0 2px #e6dcff,
+    0 0 20px rgba(158, 196, 255, 0.55),
+    0 8px 20px rgba(86, 50, 133, 0.22) !important;
+  color: #46266b !important;
+}
+
+.box-header {
+  background: linear-gradient(180deg, #c2d8ff 0%, #9ab8ff 48%, #889ef5 52%, #d4b3ff 100%) !important;
+  color: #ffffff !important;
+  border-bottom: 2.5px solid #ffffff !important;
+  text-shadow: 1px 1px 0px #4f3a8c !important;
+}
+
+.box-content p,
+.box-content h4,
+.profile-details,
+.profile-details em,
+.track-name,
+.song-title,
+.movie-title {
+  color: #46266b !important;
+}
+
+.box-content h3,
+.box-content h4,
+.box-content p strong,
+.box-content a,
+.artist-name,
+.song-artist {
+  color: #7c42b8 !important;
+}
+
+.lace-box::before,
+.lace-box .box-content::after {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Cpath fill='%238cb8ff' d='M0 0h14v1H0zM0 1h2v13H0zM12 1h2v2h-2zM10 2h2v1h-2zM8 3h3v1H8zM6 4h3v1H6zM9 4h2v2H9zM5 5h2v2H5zM3 6h3v1H3zM7 6h2v2H7zM2 7h2v3H2zM5 8h2v2H5zM1 10h2v3H1zM4 10h3v1H4zM3 11h2v2H3z'/%3E%3C/svg%3E") !important;
+}
+
+.lace-box::after,
+.lace-box .box-content::before {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Cpath fill='%23ff8cc6' d='M0 0h14v1H0zM0 1h2v13H0zM12 1h2v2h-2zM10 2h2v1h-2zM8 3h3v1H8zM6 4h3v1H6zM9 4h2v2H9zM5 5h2v2H5zM3 6h3v1H3zM7 6h2v2H7zM2 7h2v3H2zM5 8h2v2H5zM1 10h2v3H1zM4 10h3v1H4zM3 11h2v2H3z'/%3E%3C/svg%3E") !important;
+}
+
+.profile-pic {
+  border-color: #9ec4ff !important;
+  outline-color: #ff99cc !important;
+}
+
+.profile-name {
+  color: #7c42b8 !important;
+  text-shadow: 2px 2px 0px #ffffff, 0 0 10px #9ec4ff !important;
+}
+
+.online-badge {
+  background: #eef4ff !important;
+  border-color: #8cb8ff !important;
+  color: #4f6ec7 !important;
+}
+
+.contact-btn {
+  background: linear-gradient(180deg, #ffffff 0%, #e8efff 100%) !important;
+  border-color: #9ec4ff !important;
+  color: #563285 !important;
+}
+
+.contact-btn:hover {
+  background: linear-gradient(90deg, #9ec4ff, #ff99cc) !important;
+  color: #ffffff !important;
+}
+
+.ascii-art {
+  color: #7c42b8 !important;
+  text-shadow: 0 1px 0 #ffffff, 0 0 8px rgba(158, 196, 255, 0.7) !important;
+}
+
+.bookcase {
+  background: #f2f4ff !important;
+  border-color: #9ec4ff !important;
+}
+
+.shelf-tier {
+  border-bottom-color: #c5b3ff !important;
+}
+
+.shelf-label {
+  color: #563285 !important;
+  border-color: #9ec4ff !important;
+}
+
+.record-player {
+  background: linear-gradient(135deg, #eef4ff 0%, #f5ebff 100%) !important;
+  border-color: #9ec4ff !important;
+}
+
+.turntable {
+  background: linear-gradient(135deg, #9ec4ff, #ffb8dc) !important;
+  outline-color: #7c42b8 !important;
+}
+
+.status-pill {
+  background: linear-gradient(90deg, #7c9eff, #c978d9) !important;
+}
+
+.fav-songs-header {
+  background: linear-gradient(90deg, #eef4ff, #f3e8ff) !important;
+  border-color: #9ec4ff !important;
+  color: #563285 !important;
+}
+
+.song-list {
+  background: #f8f7ff !important;
+  border-color: #c5b3ff !important;
+}
+
+.song-item {
+  border-bottom-color: #d4c7ff !important;
+}
+
+.scrapbook-board {
+  background-color: #f0f3ff !important;
+  background-image:
+    radial-gradient(rgba(140, 184, 255, 0.5) 2px, transparent 2px),
+    radial-gradient(rgba(255, 133, 192, 0.45) 2px, transparent 2px) !important;
+  border-color: #9ec4ff !important;
+}
+
+.mini-mp3-player {
+  background: rgba(245, 248, 255, 0.94) !important;
+  border-color: #9ec4ff !important;
+}
+
+.mp3-btn {
+  background: linear-gradient(180deg, #ffffff 0%, #e8efff 100%) !important;
+  border-color: #9ec4ff !important;
+  color: #563285 !important;
+}
