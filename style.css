@@ -1033,45 +1033,48 @@ body {
     transform: translateY(16px) scale(0.4) rotate(45deg);
   }
 }
+
 .page-swirl {
   position: fixed;
-  width: 240px;
+  width: 210px;
   height: auto;
   pointer-events: none;
   user-select: none;
   z-index: 9990;
+  image-rendering: pixelated;
   mix-blend-mode: screen;
-  filter: invert(1) hue-rotate(175deg) saturate(2.4) brightness(1.15) drop-shadow(0 0 8px rgba(255, 133, 194, 0.9));
-  opacity: 0.95;
+  filter: invert(1) hue-rotate(175deg) saturate(2.6) brightness(1.18) drop-shadow(0 0 8px rgba(255, 117, 184, 0.9));
+  opacity: 0.96;
 }
 
 .page-swirl.top-left {
-  top: -15px;
-  left: -15px;
+  top: 4px;
+  left: 4px;
+  transform: scale(-1, -1);
 }
 
 .page-swirl.top-right {
-  top: -15px;
-  right: -15px;
-  transform: scaleX(-1);
-}
-
-.page-swirl.bottom-left {
-  bottom: -15px;
-  left: -15px;
+  top: 4px;
+  right: 4px;
   transform: scaleY(-1);
 }
 
+.page-swirl.bottom-left {
+  bottom: 4px;
+  left: 4px;
+  transform: scaleX(-1);
+}
+
 .page-swirl.bottom-right {
-  bottom: -15px;
-  right: -15px;
-  transform: scale(-1, -1);
+  bottom: 4px;
+  right: 4px;
+  transform: none;
 }
 
 @media (max-width: 900px) {
   .page-swirl {
-    width: 140px;
-    opacity: 0.75;
+    width: 120px;
+    opacity: 0.78;
   }
 }
 
