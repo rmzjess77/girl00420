@@ -433,59 +433,49 @@
   </div>
 
   <script>
-    const LASTFM_USER = "pissjess".trim();
-    const LASTFM_API_KEY = "481035ef1e9c10cd66b53faaca17f4e5".trim();
+        const DISCORD_ID = "759639249980620880".trim();
 
-    async function updateNowPlaying() {
+    async function updateSpotifyNowPlaying() {
       try {
-        const base = "https://ws." + "audioscrobbler.com";
-        const url = `${base}/2.0/?method=user.getrecenttracks&user=${encodeURIComponent(LASTFM_USER)}&api_key=${encodeURIComponent(LASTFM_API_KEY)}&format=json&limit=1`;
-        const res = await fetch(url);
-        const data = await res.json();
-
-        if (data.error) {
-          document.getElementById("track-name").textContent = "Last.fm Error";
-          document.getElementById("artist-name").textContent = data.message;
-          return;
-        }
-
-        const tracks = data.recenttracks.track;
-        const track = Array.isArray(tracks) ? tracks.at(0) : tracks;
-        const isPlaying = track["@attr"] && track["@attr"].nowplaying === "true";
-        const title = track.name;
-        const artist = track.artist["#text"];
-
-        const placeholderBase = "https://" + "placehold.co";
-        let art = `${placeholderBase}/100x100/9ec4ff/ffffff?text=♪`;
-        if (track.image && track.image.at(2) && track.image.at(2)["#text"]) {
-          art = track.image.at(2)["#text"];
-        }
-
-        document.getElementById("track-name").textContent = title;
-        document.getElementById("artist-name").textContent = artist;
-        document.getElementById("album-art").src = art;
+        const host = "https://api." + "lanyard.rest";
+        const res = await fetch(`${host}/v1/users/${encodeURIComponent(DISCORD_ID)}`);
+        const json = await res.json();
 
         const disc = document.getElementById("vinyl-disc");
         const arm = document.getElementById("tonearm");
         const status = document.getElementById("play-status");
 
-        if (isPlaying) {
+        if (!json.success) {
+          document.getElementById("track-name").textContent = "Check Discord ID";
+          document.getElementById("artist-name").textContent = "or server activity ♡";
+          return;
+        }
+
+        const spotify = json.data.spotify;
+
+        if (spotify) {
+          document.getElementById("track-name").textContent = spotify.song;
+          document.getElementById("artist-name").textContent = spotify.artist;
+          document.getElementById("album-art").src = spotify.album_art_url;
+
           disc.classList.add("spinning");
           arm.classList.add("playing");
           status.textContent = "🎶 SPINNING LIVE";
         } else {
           disc.classList.remove("spinning");
           arm.classList.remove("playing");
-          status.textContent = "💿 LAST PLAYED";
+          status.textContent = "⏸ NOT SPINNING";
+          document.getElementById("track-name").textContent = "Nothing spinning rn";
+          document.getElementById("artist-name").textContent = "girl00420 offline ♡";
         }
       } catch (err) {
-        document.getElementById("track-name").textContent = "Error: " + err.message;
-        document.getElementById("artist-name").textContent = "Check adblocker or Last.fm key";
+        document.getElementById("track-name").textContent = "Spotify Offline";
+        document.getElementById("artist-name").textContent = "Check connection ♡";
       }
     }
 
-    updateNowPlaying();
-    setInterval(updateNowPlaying, 15000);
+    updateSpotifyNowPlaying();
+    setInterval(updateSpotifyNowPlaying, 10000);
 
     const scrapGrid = document.querySelector(".full-width .scrapbook-grid");
     const scrapTrack = document.querySelector(".scrapbook-track");
